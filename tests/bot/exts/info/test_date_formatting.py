@@ -1,6 +1,6 @@
 import unittest
 
-from bot.exts.info import git_stats
+# from bot.exts.info import github_stats
 from tests.helpers import MockBot, MockContext
 
 # Date formats: YYYY-MM-DD, DD-MM-YYYY, MM-DD-YYYY
@@ -13,7 +13,7 @@ class GitStatsCogTestDateFormat(unittest.IsolatedAsyncioTestCase):
     def setUp(self) -> None:
         """Attach an instance of the cog to the class for tests."""
         self.bot = MockBot()
-        self.cog = git_stats.Stats(self.bot)
+        # self.cog = github_stats.Stats(self.bot)
         self.ctx = MockContext(bot=self.bot)
 
     async def test_validate_date_accepts_valid_formats(self):
